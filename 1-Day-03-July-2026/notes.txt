@@ -1,0 +1,44 @@
+What is Node.js
+-> Node JS is a free and open source javascript runtime, that runs on windows, mac, linux and more.
+-> It lets you to execute javascript code outside the browser, enabling the server side development with javascript.
+-> Builts on Chrome's V8 javascript engine, Node js is designed for building scable network applications effeciently.
+
+example, 
+console.log('Hello from Node.js!');
+
+
+Why Node JS?
+-> Node JS is able to handling many simulteneous connections with minimal overhead, making it perfect for:
+    1. Real time applications
+    2. APIs and microservices
+    3. Data streaming and applications.
+    4. command line tools
+    5. server side web applications.
+-> Its non blocking, event driven arcitecture makes it highly effecient for I/O Heavy workloads.
+
+
+
+Asynchronous Programming.
+-> Node js uses a Asynchronous (non-blocking) Programming.
+-> It means it keep working while waiting for tasks like reading files or a talking to a database.
+-> With Asynchronous code, Node.js can able to handle many things at once-making it fast and effecient.
+
+
+
+
+What Can Node.js Do?
+-> Web Servers: Create fast, scalable network applications
+-> File Operations: Read, write, and manage files on the server
+-> Database Interaction: Work with databases like MongoDB, MySQL, and more
+-> APIs: Build RESTful services and GraphQL APIs
+-> Real-time: Handle WebSockets for live applications
+-> CLI Tools: Create command-line applications
+
+
+
+
+What is a Node.js File?
+->Node.js files contain code that runs on the server. They usually have the .js extension and can be started with the node command.
+    1. Node.js files run tasks when certain events happen (like a web request)
+    2. They must be started on the server to have any effect
+    3. They use JavaScript syntax
